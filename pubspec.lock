@@ -93,10 +93,10 @@ packages:
     dependency: "direct main"
     description:
       name: ffmpeg_kit_flutter_new_audio
-      sha256: "6bbffb86153d3ea8ca0d0b66ff951c1ff71b35e883750a0ef2430cee781d1e35"
+      sha256: e24ffaf42519ddd8d8380ad08c31f0c145592f94e60f6738e47d241ca2a52ec2
       url: "https://pub.dev"
     source: hosted
-    version: "2.5.8"
+    version: "4.0.0"
   ffmpeg_kit_flutter_platform_interface:
     dependency: transitive
     description:
@@ -195,6 +195,14 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "4.12.0"
+  listen:
+    dependency: transitive
+    description:
+      name: listen
+      sha256: "47501a08016a43fcad79252439d723f50f14f88fa7bfd8a177e0a417e5c9e1f2"
+      url: "https://pub.dev"
+    source: hosted
+    version: "1.0.1"
   logging:
     dependency: transitive
     description:
